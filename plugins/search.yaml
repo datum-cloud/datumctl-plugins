@@ -9,41 +9,41 @@ spec:
     message: search moved to the Milo plugin catalog.
     replacement:
       catalog: milo-os/cli-plugins
-  version: v0.8.13
+  version: v0.8.14
   platforms:
     - selector:
         matchLabels:
           os: linux
           arch: amd64
-      uri: https://github.com/milo-os/search/releases/download/v0.8.13/milo-search_Linux_x86_64.tar.gz
-      sha256: d0f8d7f4a133edb0c2d45f98d84ea1be7036f5448684420a97d871cb033faf3f
+      uri: https://github.com/milo-os/search/releases/download/v0.8.14/milo-search_Linux_x86_64.tar.gz
+      sha256: b5a27ac1bd94e24fdabc1c78ef956fd9b62ac61dc5966fa77b8f775e121ed6f8
     - selector:
         matchLabels:
           os: linux
           arch: arm64
-      uri: https://github.com/milo-os/search/releases/download/v0.8.13/milo-search_Linux_arm64.tar.gz
-      sha256: 852adb9d9b558a4a4064a2ec2a8cb68f30be164953c422e180bc2261a349ca89
+      uri: https://github.com/milo-os/search/releases/download/v0.8.14/milo-search_Linux_arm64.tar.gz
+      sha256: 15bb7a8007d77bf089ab4e6ab2a242bf580787a85d5c76f9c6a9afbf6fd0ec39
     - selector:
         matchLabels:
           os: darwin
           arch: amd64
-      uri: https://github.com/milo-os/search/releases/download/v0.8.13/milo-search_Darwin_x86_64.tar.gz
-      sha256: a0166a2840f91555b61da6ee5b18cb9ac7bb84892bbccf0b35b0712b88431019
+      uri: https://github.com/milo-os/search/releases/download/v0.8.14/milo-search_Darwin_x86_64.tar.gz
+      sha256: 7c4fc386bc5ce069d693bdef829c8813108ffc7a6ac0f1d805b4f30cb243c4f1
     - selector:
         matchLabels:
           os: darwin
           arch: arm64
-      uri: https://github.com/milo-os/search/releases/download/v0.8.13/milo-search_Darwin_arm64.tar.gz
-      sha256: 5bf728f7525f4dd9ddbb9ba8ee700e9ecfa3ae8a3277ad37073b673085e6cb86
+      uri: https://github.com/milo-os/search/releases/download/v0.8.14/milo-search_Darwin_arm64.tar.gz
+      sha256: 707567a025c07e5d8ee9d11464a66f96c1ffcc8d62b39c4dc16704240ce7ee9f
     - selector:
         matchLabels:
           os: windows
           arch: amd64
-      uri: https://github.com/milo-os/search/releases/download/v0.8.13/milo-search_Windows_x86_64.zip
-      sha256: 28c38b034e01abe80ced2fb02ed6f13baca01747f55f6fecd1c5f5e3bb53f018
+      uri: https://github.com/milo-os/search/releases/download/v0.8.14/milo-search_Windows_x86_64.zip
+      sha256: cacf479c9f21d09a2ddf6d96d90b7bbc0febb47ad35f90a39a7ede30dc37c75e
     - selector:
         matchLabels:
           os: windows
           arch: arm64
-      uri: https://github.com/milo-os/search/releases/download/v0.8.13/milo-search_Windows_arm64.zip
-      sha256: 91a0ad141203e932632c8add3c10ffb55438f1b582ae4a220a158cad085e5079
+      uri: https://github.com/milo-os/search/releases/download/v0.8.14/milo-search_Windows_arm64.zip
+      sha256: c35a5be83802600102077ec42c487f15f29e61b170279535045149ab0f8467cf
