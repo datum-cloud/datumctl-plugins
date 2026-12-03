@@ -240,54 +240,54 @@ items:
       message: ipam moved to the Milo plugin catalog.
       replacement:
         catalog: milo-os/cli-plugins
-    version: v0.7.1
+    version: v0.8.0
     platforms:
     - selector:
         matchLabels:
           os: linux
           arch: amd64
-      uri: https://github.com/milo-os/ipam/releases/download/v0.7.1/milo-ipam_Linux_x86_64.tar.gz
-      sha256: c443ee437cd8c98ae11534b01bc3769004decfc83fbac7252bffd02f5e69b0f3
+      uri: https://github.com/milo-os/ipam/releases/download/v0.8.0/milo-ipam_Linux_x86_64.tar.gz
+      sha256: abc0e5a62e09b872bcbdda7e6ae6a0b10fb9968f51220da1fa5620fc92fb2f96
       files:
       - from: milo-ipam
     - selector:
         matchLabels:
           os: linux
           arch: arm64
-      uri: https://github.com/milo-os/ipam/releases/download/v0.7.1/milo-ipam_Linux_arm64.tar.gz
-      sha256: 15f01bb3d8ccf3d828927f3873c9053f2c90961669d58992e6a98c61cb8be0f9
+      uri: https://github.com/milo-os/ipam/releases/download/v0.8.0/milo-ipam_Linux_arm64.tar.gz
+      sha256: ba17547e69edbb99b5f713aab157bc7200ae99783a42aa643c3251421f07c683
       files:
       - from: milo-ipam
     - selector:
         matchLabels:
           os: darwin
           arch: amd64
-      uri: https://github.com/milo-os/ipam/releases/download/v0.7.1/milo-ipam_Darwin_x86_64.tar.gz
-      sha256: 55e7db729ebef5432ddf89a5a8ed15f80af82f08691ca064f14ae5f1aff05500
+      uri: https://github.com/milo-os/ipam/releases/download/v0.8.0/milo-ipam_Darwin_x86_64.tar.gz
+      sha256: 18bb7f0a4682ba8738d3914b6361cdc31feb65430f170846206ff60cbea344f2
       files:
       - from: milo-ipam
     - selector:
         matchLabels:
           os: darwin
           arch: arm64
-      uri: https://github.com/milo-os/ipam/releases/download/v0.7.1/milo-ipam_Darwin_arm64.tar.gz
-      sha256: 333544ddb1f189b4cfec896d5034cf44402bd2c6906c121b97c24661ec3d6601
+      uri: https://github.com/milo-os/ipam/releases/download/v0.8.0/milo-ipam_Darwin_arm64.tar.gz
+      sha256: 13e4ea82059da663bc1c3116258af058671b604df895875e08360e332f976dae
       files:
       - from: milo-ipam
     - selector:
         matchLabels:
           os: windows
           arch: amd64
-      uri: https://github.com/milo-os/ipam/releases/download/v0.7.1/milo-ipam_Windows_x86_64.zip
-      sha256: 6da2b435af0a7eaa0ad8c2b26c72ae76a4179c995bbe20fa88ffff398c7b13d0
+      uri: https://github.com/milo-os/ipam/releases/download/v0.8.0/milo-ipam_Windows_x86_64.zip
+      sha256: e8ddc4f9353e5d701b90eccdc4bf5447c7cddc2349aafcd0d4623eaaa0656129
       files:
       - from: milo-ipam.exe
     - selector:
         matchLabels:
           os: windows
           arch: arm64
-      uri: https://github.com/milo-os/ipam/releases/download/v0.7.1/milo-ipam_Windows_arm64.zip
-      sha256: 9dec41d29c11c1e1ebfb05bea069e7dd9c5807c15bd7d52d865d220a4704915a
+      uri: https://github.com/milo-os/ipam/releases/download/v0.8.0/milo-ipam_Windows_arm64.zip
+      sha256: 858f86e83c5216db0ba08990a9b99ab11a6a6dea6f44a4e81d4509517c403513
       files:
       - from: milo-ipam.exe
 - apiVersion: datumctl.datum.net/v1alpha1
