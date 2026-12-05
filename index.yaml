@@ -101,54 +101,54 @@ items:
       message: billing moved to the Milo plugin catalog.
       replacement:
         catalog: milo-os/cli-plugins
-    version: v0.14.0
+    version: v0.16.0
     platforms:
     - selector:
         matchLabels:
           os: linux
           arch: amd64
-      uri: https://github.com/milo-os/billing/releases/download/v0.14.0/milo-billing_Linux_x86_64.tar.gz
-      sha256: 174fe1cdb401456e41995adb274682aa393d37007a3b8c6bb262c3b7c5f07e5f
+      uri: https://github.com/milo-os/billing/releases/download/v0.16.0/milo-billing_Linux_x86_64.tar.gz
+      sha256: 1716d865c27025c39409a5f5ad337a9acad6320f6b8acb2c70da58ea28f03470
       files:
       - from: milo-billing
     - selector:
         matchLabels:
           os: linux
           arch: arm64
-      uri: https://github.com/milo-os/billing/releases/download/v0.14.0/milo-billing_Linux_arm64.tar.gz
-      sha256: dbb50e2ebd6dbd7fa5b75e428f30f988e2c47aeeefb8aeacf38bf3fe07acdd24
+      uri: https://github.com/milo-os/billing/releases/download/v0.16.0/milo-billing_Linux_arm64.tar.gz
+      sha256: 516ffc7169cb8a3f8c1bd19cbbc6ba160dfd4743c3dc6240998c3940c0d008f3
       files:
       - from: milo-billing
     - selector:
         matchLabels:
           os: darwin
           arch: amd64
-      uri: https://github.com/milo-os/billing/releases/download/v0.14.0/milo-billing_Darwin_x86_64.tar.gz
-      sha256: e5f0c3ef54b85a0bcc07562782f6af4288716ec41101c07b993c7c0481547a15
+      uri: https://github.com/milo-os/billing/releases/download/v0.16.0/milo-billing_Darwin_x86_64.tar.gz
+      sha256: 5d8ee8e55d2e938c74d7640750247b8d1eee1b51f6e0a4145f163b6078afd987
       files:
       - from: milo-billing
     - selector:
         matchLabels:
           os: darwin
           arch: arm64
-      uri: https://github.com/milo-os/billing/releases/download/v0.14.0/milo-billing_Darwin_arm64.tar.gz
-      sha256: 6ca0e9cfcb5755b8f641dc70c50ac65b670aba40536720e197744bd43d3ce28c
+      uri: https://github.com/milo-os/billing/releases/download/v0.16.0/milo-billing_Darwin_arm64.tar.gz
+      sha256: d0eeaf32c1c2c8b32675c3e0355193737b39005de9a60cc02cef859ed9acc204
       files:
       - from: milo-billing
     - selector:
         matchLabels:
           os: windows
           arch: amd64
-      uri: https://github.com/milo-os/billing/releases/download/v0.14.0/milo-billing_Windows_x86_64.zip
-      sha256: 34b7ba93c4fc747f6f19460013a448025f355680b53b9cc24c96adc059ef4ced
+      uri: https://github.com/milo-os/billing/releases/download/v0.16.0/milo-billing_Windows_x86_64.zip
+      sha256: 8f520ff34e99fc7a390fb1bcd6aeb97d000ba14e3f52dcf23c4a80281f9c17b4
       files:
       - from: milo-billing.exe
     - selector:
         matchLabels:
           os: windows
           arch: arm64
-      uri: https://github.com/milo-os/billing/releases/download/v0.14.0/milo-billing_Windows_arm64.zip
-      sha256: 3262fd0ee7e9074c44bdde605205a275c7daf8687145d77dbf4798003d93aaa5
+      uri: https://github.com/milo-os/billing/releases/download/v0.16.0/milo-billing_Windows_arm64.zip
+      sha256: c0caac4a729ace6ee7f22a37daa6bd9d60886f633ab1ec5e8734c07986b25c3f
       files:
       - from: milo-billing.exe
 - apiVersion: datumctl.datum.net/v1alpha1
