@@ -197,38 +197,38 @@ items:
   spec:
     shortDescription: Manage DNS zones and records on Datum Cloud
     homepage: https://github.com/datum-cloud/dns-operator
-    version: v0.16.1
+    version: v0.20.0
     platforms:
     - selector:
         matchLabels:
           os: linux
           arch: amd64
-      uri: https://github.com/datum-cloud/dns/releases/download/v0.16.1/datumctl-dns_Linux_x86_64.tar.gz
-      sha256: 0639f58920e17db6a306fa9e1e26cabb24ed7a78336955734471eaf66b60e998
+      uri: https://github.com/datum-cloud/dns/releases/download/v0.20.0/datumctl-dns_Linux_x86_64.tar.gz
+      sha256: f2d97af4b19f6391c74d57ea16fc032e00b0ffb3e23ab6d58a81a279fa2cdc10
     - selector:
         matchLabels:
           os: linux
           arch: arm64
-      uri: https://github.com/datum-cloud/dns/releases/download/v0.16.1/datumctl-dns_Linux_arm64.tar.gz
-      sha256: 37ca637907ffc2f45ac3fb2ef318b6f6a1340db94e44b756eeea894e9760b6cc
+      uri: https://github.com/datum-cloud/dns/releases/download/v0.20.0/datumctl-dns_Linux_arm64.tar.gz
+      sha256: fc5f796b90cab5bc196197f6c3b3dd869f7e869d19c739cc1dd5f720afcae233
     - selector:
         matchLabels:
           os: darwin
           arch: amd64
-      uri: https://github.com/datum-cloud/dns/releases/download/v0.16.1/datumctl-dns_Darwin_x86_64.tar.gz
-      sha256: c42e4c36b07fa2737eaf818115c39113064a90a2faa5506fee96764358429555
+      uri: https://github.com/datum-cloud/dns/releases/download/v0.20.0/datumctl-dns_Darwin_x86_64.tar.gz
+      sha256: 15db3616a353e75c97a8e5acec46a700c55acf7c3cf73d98fd427a5eee7b0127
     - selector:
         matchLabels:
           os: darwin
           arch: arm64
-      uri: https://github.com/datum-cloud/dns/releases/download/v0.16.1/datumctl-dns_Darwin_arm64.tar.gz
-      sha256: a4fb46368c7c9431b32c59e991e7d3fb1aec3b651d2f9e4cf81b8802662f7e27
+      uri: https://github.com/datum-cloud/dns/releases/download/v0.20.0/datumctl-dns_Darwin_arm64.tar.gz
+      sha256: 300705ae30bb7fd3b9a2f977667cb61e34a39c24c85b587038b4de2a6eeccd37
     - selector:
         matchLabels:
           os: windows
           arch: amd64
-      uri: https://github.com/datum-cloud/dns/releases/download/v0.16.1/datumctl-dns_Windows_x86_64.zip
-      sha256: 76cd61f708d53d65bb4f1fa906423dce015a09079a6dd99ebbe3866a32e85910
+      uri: https://github.com/datum-cloud/dns/releases/download/v0.20.0/datumctl-dns_Windows_x86_64.zip
+      sha256: f2b2766c5232eb9c9be0a106ded1ed27299f3db5ef502c1367fb1cc8c8bf4e39
 - apiVersion: datumctl.datum.net/v1alpha1
   kind: Plugin
   metadata:
