@@ -10,6 +10,7 @@ The official plugin catalog for [datumctl](https://github.com/datum-cloud/datumc
 | [assistant](plugins/assistant.yaml) | **Deprecated:** moved to the [Milo catalog](https://github.com/milo-os/cli-plugins). Chat with Patch, the Datum Cloud assistant, and browse your conversation history |
 | [billing](plugins/billing.yaml) | **Deprecated:** moved to the [Milo catalog](https://github.com/milo-os/cli-plugins). View metered usage and spend for your organization or project |
 | [compute](plugins/compute.yaml) | Deploy and manage containerized workloads on Datum Cloud |
+| [connect](plugins/connect.yaml) | Connect this device to your Datum Cloud project networks |
 | [dns](plugins/dns.yaml) | Manage DNS zones and records on Datum Cloud |
 | [ipam](plugins/ipam.yaml) | **Deprecated:** moved to the [Milo catalog](https://github.com/milo-os/cli-plugins). Manage IP address space (pools and prefixes) across the platform |
 | [network](plugins/network.yaml) | Create and manage networks and network services on Datum Cloud |
