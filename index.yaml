@@ -265,6 +265,46 @@ items:
 - apiVersion: datumctl.datum.net/v1alpha1
   kind: Plugin
   metadata:
+    name: env
+  spec:
+    shortDescription: Run programs with config and secrets from Datum Cloud, and manage
+      them
+    homepage: https://github.com/datum-cloud/env
+    version: v1.0.0
+    platforms:
+    - selector:
+        matchLabels:
+          os: linux
+          arch: amd64
+      uri: https://github.com/datum-cloud/env/releases/download/v1.0.0/datumctl-env_Linux_x86_64.tar.gz
+      sha256: e8afda16b6a8feb6f71ba3c7783eefa5abc370d8caed2cc08ddbc8fe8968ce65
+    - selector:
+        matchLabels:
+          os: linux
+          arch: arm64
+      uri: https://github.com/datum-cloud/env/releases/download/v1.0.0/datumctl-env_Linux_arm64.tar.gz
+      sha256: 4aa2d342f9b3282766e6b723c2e75526fcbb1774b77270ab42313b7d470fe132
+    - selector:
+        matchLabels:
+          os: darwin
+          arch: amd64
+      uri: https://github.com/datum-cloud/env/releases/download/v1.0.0/datumctl-env_Darwin_x86_64.tar.gz
+      sha256: 01fb530ce5d1f3b8afea0375b692f619ca6bdaf1b8c00c9de6af048376c21f7c
+    - selector:
+        matchLabels:
+          os: darwin
+          arch: arm64
+      uri: https://github.com/datum-cloud/env/releases/download/v1.0.0/datumctl-env_Darwin_arm64.tar.gz
+      sha256: 39b966a5c6f61d94818237b9b5b61bca78f032bb14f2638db536e79214b16118
+    - selector:
+        matchLabels:
+          os: windows
+          arch: amd64
+      uri: https://github.com/datum-cloud/env/releases/download/v1.0.0/datumctl-env_Windows_x86_64.zip
+      sha256: b823adeae4e1d8cdb85c2b86eaa5dc06f1f48db3f59b7c8a1efed55d2a9840a3
+- apiVersion: datumctl.datum.net/v1alpha1
+  kind: Plugin
+  metadata:
     name: ipam
   spec:
     shortDescription: Manage IP address space (pools and prefixes) across the platform
