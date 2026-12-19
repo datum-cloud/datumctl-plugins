@@ -5,35 +5,35 @@ metadata:
 spec:
   shortDescription: Create and manage networks and network services on Datum Cloud
   homepage: https://github.com/datum-cloud/network-services-operator
-  version: v0.37.0
+  version: v0.47.2
   platforms:
     - selector:
         matchLabels:
           os: linux
           arch: amd64
-      uri: https://github.com/datum-cloud/network-services-operator/releases/download/v0.37.0/datumctl-network_Linux_x86_64.tar.gz
-      sha256: d56562da408a7b472c34c6362cb9d047d8c1d59c28c87459cfc30b26d683bd63
+      uri: https://github.com/datum-cloud/network-services-operator/releases/download/v0.47.2/datumctl-network_Linux_x86_64.tar.gz
+      sha256: 7d40df5a8e60baa5de4dd178576ff128c0da5cfd7d88e654b42263821fc63be1
     - selector:
         matchLabels:
           os: linux
           arch: arm64
-      uri: https://github.com/datum-cloud/network-services-operator/releases/download/v0.37.0/datumctl-network_Linux_arm64.tar.gz
-      sha256: dd948135151953c4a46081b3436f80b6dbf57c7827795063f5ecc9c22daac41e
+      uri: https://github.com/datum-cloud/network-services-operator/releases/download/v0.47.2/datumctl-network_Linux_arm64.tar.gz
+      sha256: 4ad92524817abeba71f1f574a69ab56056b0687768e8dae39571e15252ed9ba6
     - selector:
         matchLabels:
           os: darwin
           arch: amd64
-      uri: https://github.com/datum-cloud/network-services-operator/releases/download/v0.37.0/datumctl-network_Darwin_x86_64.tar.gz
-      sha256: 8fe696c35ff015a3fe94cc2ca78dfbe279e6104b24aa56312d0a24f37acb8d20
+      uri: https://github.com/datum-cloud/network-services-operator/releases/download/v0.47.2/datumctl-network_Darwin_x86_64.tar.gz
+      sha256: b0fe25bdb9c833271b582613cb2ff442e235d59f742b9eb5939c0dd75edb9f2a
     - selector:
         matchLabels:
           os: darwin
           arch: arm64
-      uri: https://github.com/datum-cloud/network-services-operator/releases/download/v0.37.0/datumctl-network_Darwin_arm64.tar.gz
-      sha256: 4ac4824bb80e9685c7fe5001217fe86c0e841e530d381f8a23c1427f12546c6c
+      uri: https://github.com/datum-cloud/network-services-operator/releases/download/v0.47.2/datumctl-network_Darwin_arm64.tar.gz
+      sha256: 2428d64cff2ec0d1fea7bd9aea858498b6e93409f875829b0b81635f5607bad4
     - selector:
         matchLabels:
           os: windows
           arch: amd64
-      uri: https://github.com/datum-cloud/network-services-operator/releases/download/v0.37.0/datumctl-network_Windows_x86_64.zip
-      sha256: 8a38ce2ccde8f5e023acbc8acb9b1ce14e2cc8a9e9e1b069d30b7111a6807203
+      uri: https://github.com/datum-cloud/network-services-operator/releases/download/v0.47.2/datumctl-network_Windows_x86_64.zip
+      sha256: fed0a99562eaffa405aeccedb468cb33944e068bd4969f8057ed783ce0b2eff5
