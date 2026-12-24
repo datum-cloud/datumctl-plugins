@@ -8,38 +8,38 @@ items:
   spec:
     shortDescription: Create and manage Application Load Balancers on Datum Cloud
     homepage: https://github.com/datum-cloud/network-services-operator
-    version: v0.37.0
+    version: v0.48.0
     platforms:
     - selector:
         matchLabels:
           os: linux
           arch: amd64
-      uri: https://github.com/datum-cloud/network-services-operator/releases/download/v0.37.0/datumctl-alb_Linux_x86_64.tar.gz
-      sha256: e779b08c37c948f319621511fc12205f7851ec305dffd60a8e7688c661ae5faa
+      uri: https://github.com/datum-cloud/network-services-operator/releases/download/v0.48.0/datumctl-alb_Linux_x86_64.tar.gz
+      sha256: 17d264cef4931ddc46ed16260822825d831dd886681ffa9b3e56c61c85354a37
     - selector:
         matchLabels:
           os: linux
           arch: arm64
-      uri: https://github.com/datum-cloud/network-services-operator/releases/download/v0.37.0/datumctl-alb_Linux_arm64.tar.gz
-      sha256: 92f29c22174c68a8d49b0f280bcfc71bbad76c413e9cb1d43477f920be1a7ffc
+      uri: https://github.com/datum-cloud/network-services-operator/releases/download/v0.48.0/datumctl-alb_Linux_arm64.tar.gz
+      sha256: cd3fb6e580db354c2a398044ecb96fecd142d976a08983ba0a51492d9e68ad80
     - selector:
         matchLabels:
           os: darwin
           arch: amd64
-      uri: https://github.com/datum-cloud/network-services-operator/releases/download/v0.37.0/datumctl-alb_Darwin_x86_64.tar.gz
-      sha256: f64f074a9fb8197c05cf83413413417ecd98cec97ce5d5cded9a5456b7b06521
+      uri: https://github.com/datum-cloud/network-services-operator/releases/download/v0.48.0/datumctl-alb_Darwin_x86_64.tar.gz
+      sha256: 20c39629d3b6249d71bb9749aebe09e8a14dc2f7cc78cd33bd06299600606d62
     - selector:
         matchLabels:
           os: darwin
           arch: arm64
-      uri: https://github.com/datum-cloud/network-services-operator/releases/download/v0.37.0/datumctl-alb_Darwin_arm64.tar.gz
-      sha256: dbb84d858a7a5a9c9a99f6da97190d7bd5ca817fd3eef62323a0147fa527b2b1
+      uri: https://github.com/datum-cloud/network-services-operator/releases/download/v0.48.0/datumctl-alb_Darwin_arm64.tar.gz
+      sha256: 089642544a46cf7cc8d56c8570d702411bffd0d7d68c6dfa62f250b7bb5ba5d2
     - selector:
         matchLabels:
           os: windows
           arch: amd64
-      uri: https://github.com/datum-cloud/network-services-operator/releases/download/v0.37.0/datumctl-alb_Windows_x86_64.zip
-      sha256: 0a1fb9239c5973a424d586b539c051defe36190310f45026d34ed4e483fe1e3e
+      uri: https://github.com/datum-cloud/network-services-operator/releases/download/v0.48.0/datumctl-alb_Windows_x86_64.zip
+      sha256: e0b4b5a684a6b67479ed0169ff7820d8c48331a0645b35c481d4c53f382b95fc
 - apiVersion: datumctl.datum.net/v1alpha1
   kind: Plugin
   metadata:
