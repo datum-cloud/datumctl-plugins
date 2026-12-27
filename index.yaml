@@ -197,32 +197,32 @@ items:
   spec:
     shortDescription: Connect this device to your Datum Cloud project networks
     homepage: https://github.com/datum-cloud/connect
-    version: v0.1.0
+    version: v0.3.0
     platforms:
     - selector:
         matchLabels:
           os: linux
           arch: amd64
-      uri: https://github.com/datum-cloud/connect/releases/download/v0.1.0/datumctl-connect_Linux_x86_64.tar.gz
-      sha256: c1fcb6c1f17c5292e24fa01909407963441199e0ebb9ec85f25294f5c6ea1c1a
+      uri: https://github.com/datum-cloud/connect/releases/download/v0.3.0/datumctl-connect_Linux_x86_64.tar.gz
+      sha256: 35f33bdd9a2c6935e04362994a55f6b7c64d330ae4f763bf96d125f0015030ab
     - selector:
         matchLabels:
           os: linux
           arch: arm64
-      uri: https://github.com/datum-cloud/connect/releases/download/v0.1.0/datumctl-connect_Linux_arm64.tar.gz
-      sha256: 10419d4029f15f2353485a48a435ff34d1602131bc2a1c71e5b2707dac1b7e8f
+      uri: https://github.com/datum-cloud/connect/releases/download/v0.3.0/datumctl-connect_Linux_arm64.tar.gz
+      sha256: b5f8c160d967f28ae45609cc14be2e8be194a4637aac1062d2797225b9b330e0
     - selector:
         matchLabels:
           os: darwin
           arch: amd64
-      uri: https://github.com/datum-cloud/connect/releases/download/v0.1.0/datumctl-connect_Darwin_x86_64.tar.gz
-      sha256: 02793e18ccec238059203948dd994b33308280886f8190a46dcbe9cb3747da35
+      uri: https://github.com/datum-cloud/connect/releases/download/v0.3.0/datumctl-connect_Darwin_x86_64.tar.gz
+      sha256: 811f2349a14cd5dc293d4afe39c89c27de72704aa6e9943d9d127d4dcc72d3f5
     - selector:
         matchLabels:
           os: darwin
           arch: arm64
-      uri: https://github.com/datum-cloud/connect/releases/download/v0.1.0/datumctl-connect_Darwin_arm64.tar.gz
-      sha256: 0dbf57a3b42e06f76470614d037bd25a262615a3e1419fd8b3fb2bb4b0611e29
+      uri: https://github.com/datum-cloud/connect/releases/download/v0.3.0/datumctl-connect_Darwin_arm64.tar.gz
+      sha256: 6dc735a318ae82a46b1e682d5fa3e0d51b36fdd9ebb4ff8689df766c3d00d5d1
 - apiVersion: datumctl.datum.net/v1alpha1
   kind: Plugin
   metadata:
