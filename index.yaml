@@ -52,44 +52,44 @@ items:
       message: assistant moved to the Milo plugin catalog.
       replacement:
         catalog: milo-os/cli-plugins
-    version: v0.0.16
+    version: v0.0.18
     platforms:
     - selector:
         matchLabels:
           os: linux
           arch: amd64
-      uri: https://github.com/milo-os/assistant/releases/download/v0.0.16/milo-assistant_Linux_x86_64.tar.gz
-      sha256: af294e2eb32885ee0345085349c4a292bece231756c3e13d6c1d17422fdec2ef
+      uri: https://github.com/milo-os/assistant/releases/download/v0.0.18/milo-assistant_Linux_x86_64.tar.gz
+      sha256: 3fdd1b71e1d3e7c15eeb696ae6d9a59305b9f329827045c85d2b8a5c674cdee6
     - selector:
         matchLabels:
           os: linux
           arch: arm64
-      uri: https://github.com/milo-os/assistant/releases/download/v0.0.16/milo-assistant_Linux_arm64.tar.gz
-      sha256: f726cb79eb68f990c3571351ab2a9a6f3f01a3c4373f16141a67d60d0ff97d42
+      uri: https://github.com/milo-os/assistant/releases/download/v0.0.18/milo-assistant_Linux_arm64.tar.gz
+      sha256: 329d9c9f26f268f6976b463dd0a58de2e95f3fe5f752fa1452c5d9ef477c5611
     - selector:
         matchLabels:
           os: darwin
           arch: amd64
-      uri: https://github.com/milo-os/assistant/releases/download/v0.0.16/milo-assistant_Darwin_x86_64.tar.gz
-      sha256: c6d60a5b90b02c50a02db4d7b517047268e9eeea5e855c6bbf698f893372c554
+      uri: https://github.com/milo-os/assistant/releases/download/v0.0.18/milo-assistant_Darwin_x86_64.tar.gz
+      sha256: df451e70a2f625818052aa5ec27a2732d8a29d79d3970149ae94fb6ba1b018f2
     - selector:
         matchLabels:
           os: darwin
           arch: arm64
-      uri: https://github.com/milo-os/assistant/releases/download/v0.0.16/milo-assistant_Darwin_arm64.tar.gz
-      sha256: 3d005aa1ec6c684dc57e47561a047aa12cfa11b5cbc078484a77674adb219a6c
+      uri: https://github.com/milo-os/assistant/releases/download/v0.0.18/milo-assistant_Darwin_arm64.tar.gz
+      sha256: 6370f7887d813bf6189184d56787ceb8852f8458a20849986f0283771140fd3e
     - selector:
         matchLabels:
           os: windows
           arch: amd64
-      uri: https://github.com/milo-os/assistant/releases/download/v0.0.16/milo-assistant_Windows_x86_64.zip
-      sha256: 05e45c36e0a87a5f70e6a059b81c866c9212cc5472b9edb10a9ca2e0d078c9f9
+      uri: https://github.com/milo-os/assistant/releases/download/v0.0.18/milo-assistant_Windows_x86_64.zip
+      sha256: d218a8f021d34234fc2aaaf6d66a50a0639536d4dca0f812f3b7bafb5311c013
     - selector:
         matchLabels:
           os: windows
           arch: arm64
-      uri: https://github.com/milo-os/assistant/releases/download/v0.0.16/milo-assistant_Windows_arm64.zip
-      sha256: f12256bb72069ccea9cf4e488d17ee74a4049cd03e4f1fab95b6100f2a2c1d07
+      uri: https://github.com/milo-os/assistant/releases/download/v0.0.18/milo-assistant_Windows_arm64.zip
+      sha256: c6ba667352d6665376ac993d58b95a528c5c47d913e4393ab4d6e4c13bdc7985
 - apiVersion: datumctl.datum.net/v1alpha1
   kind: Plugin
   metadata:
