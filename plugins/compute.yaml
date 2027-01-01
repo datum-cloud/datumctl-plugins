@@ -5,35 +5,35 @@ metadata:
 spec:
   shortDescription: Deploy and manage containerized workloads on Datum Cloud
   homepage: https://github.com/datum-cloud/compute
-  version: v0.19.0
+  version: v0.19.1
   platforms:
     - selector:
         matchLabels:
           os: linux
           arch: amd64
-      uri: https://github.com/datum-cloud/compute/releases/download/v0.19.0/datumctl-compute_Linux_x86_64.tar.gz
-      sha256: 42b7e5c02eb0b194cdfc456ba29257244987c4066be28a44b845e8ee91cebe6d
+      uri: https://github.com/datum-cloud/compute/releases/download/v0.19.1/datumctl-compute_Linux_x86_64.tar.gz
+      sha256: e9cd483e9403ca0053570ef44b23a8b0f89855fd0cd9cfb09ebe1f53af58e7af
     - selector:
         matchLabels:
           os: linux
           arch: arm64
-      uri: https://github.com/datum-cloud/compute/releases/download/v0.19.0/datumctl-compute_Linux_arm64.tar.gz
-      sha256: 14df2738dc2e453e0749825ecc463fa0e03cb1f8435dc3a9e2f915e150847618
+      uri: https://github.com/datum-cloud/compute/releases/download/v0.19.1/datumctl-compute_Linux_arm64.tar.gz
+      sha256: c5bdd95bee41dc41232d87ee679191f8f57f00ea0afffc0ddbc07b8a6c9c5727
     - selector:
         matchLabels:
           os: darwin
           arch: amd64
-      uri: https://github.com/datum-cloud/compute/releases/download/v0.19.0/datumctl-compute_Darwin_x86_64.tar.gz
-      sha256: 745a321016f2f2a407d811b3dc081f18bb473f8e1ba814832375e4b9e1039878
+      uri: https://github.com/datum-cloud/compute/releases/download/v0.19.1/datumctl-compute_Darwin_x86_64.tar.gz
+      sha256: 8198b521d6a83036b4297446071b252e10825071abac2bdbacb208b0845502f2
     - selector:
         matchLabels:
           os: darwin
           arch: arm64
-      uri: https://github.com/datum-cloud/compute/releases/download/v0.19.0/datumctl-compute_Darwin_arm64.tar.gz
-      sha256: b5bdbc4fa37ffcbe24095edbb97aca1bccef279b14831dbd55551620f21fa231
+      uri: https://github.com/datum-cloud/compute/releases/download/v0.19.1/datumctl-compute_Darwin_arm64.tar.gz
+      sha256: dd752641e2d5fd29758c66654e9ffe9441677f6cc96b28ad5ea421ba8c8a8919
     - selector:
         matchLabels:
           os: windows
           arch: amd64
-      uri: https://github.com/datum-cloud/compute/releases/download/v0.19.0/datumctl-compute_Windows_x86_64.zip
-      sha256: c25e010c48beac20b7f8f72d636b93ea6b0aeba08ccee312c3c20ee668df57be
+      uri: https://github.com/datum-cloud/compute/releases/download/v0.19.1/datumctl-compute_Windows_x86_64.zip
+      sha256: 13ab86c5c0147ca422c5eb914399c8ba634b1f1a866da4f434aed7de649ccfdb
